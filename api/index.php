@@ -5,7 +5,7 @@ use Illuminate\Http\Request;
 
 define('LARAVEL_START', microtime(true));
 
-$tmp = sys_get_temp_dir().'/inventory-laravel';
+$tmp = sys_get_temp_dir().'/inventory-api';
 
 $serverlessEnv = [
     'APP_CONFIG_CACHE' => $tmp.'/bootstrap/config.php',
